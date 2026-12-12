@@ -1,0 +1,7 @@
+# Personal settings (your VPN IP and paths) - copy config.example.json to create it
+config.json
+
+# Runtime files written next to the scripts
+ipguard.log
+ipguard.state.json
+*.log

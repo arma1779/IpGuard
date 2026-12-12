@@ -1,0 +1,43 @@
+{
+  "AllowedIPs": [
+    "PUT.YOUR.VPN.IP"
+  ],
+  "AllowedCountries": [
+    "DE"
+  ],
+
+  "TunnelInterface": "xray_tun",
+
+  "VpnApps": [
+    "C:\\Tools\\v2rayN-windows-64\\v2rayN.exe",
+    "C:\\Tools\\v2rayN-windows-64\\bin\\xray\\xray.exe",
+    "C:\\Tools\\v2rayN-windows-64\\bin\\sing_box\\sing-box.exe",
+    "C:\\Tools\\v2rayN-windows-64\\bin\\mihomo\\mihomo.exe"
+  ],
+
+  "AllowLan": false,
+  "AllowSystemDnsOutsideTunnel": false,
+
+  "FastCheckMs": 250,
+  "PublicIpCheckMs": 1000,
+  "FailuresBeforeBlock": 2,
+  "GoodChecksBeforeUnblock": 2,
+  "LeakCheckSeconds": 30,
+  "DnsLeakCheckSeconds": 120,
+  "DnsLeakAction": "Block",
+  "KillConnectionsOnBlock": true,
+  "ManageSystemProxy": true,
+  "TunnelDnsServers": [
+    "1.1.1.1",
+    "8.8.8.8"
+  ],
+
+  "IpServices": [
+    "https://1.1.1.1/cdn-cgi/trace",
+    "https://api.ipify.org",
+    "https://checkip.amazonaws.com",
+    "https://icanhazip.com"
+  ],
+
+  "LogFile": "ipguard.log"
+}
